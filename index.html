@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tanda Pengenal Pelajar - [Nama Siswa]</title>
+    <style>
+        /* Gaya CSS untuk tampilan yang rapi */
+    body {
+        /* Hapus warna background-color: #f4f4f9; dari sini */
+        font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        min-height: 100vh;
+        margin: 0;
+
+        /* >>> BAGIAN BARU UNTUK ANIMASI BACKGROUND <<< */
+        /* Tentukan warna gradient awal dan ukuran besar agar bisa digeser */
+        background: linear-gradient(-45deg, #FF6F61, #FFD07F, #6B5B95, #88B04B);
+        background-size: 400% 400%;
+        /* Terapkan animasi */
+        animation: GradientShift 15s ease infinite; 
+    }
+
+    /* Definisi animasi pergerakan gradient */
+    @keyframes GradientShift {
+        0% {
+            background-position: 0% 50%;
+        }
+        50% {
+            background-position: 100% 50%;
+        }
+        100% {
+            background-position: 0% 50%;
+        }
+    }
+    /* >>> AKHIR BAGIAN ANIMASI BACKGROUND <<< */
+
+
+    /* Styling Kartu Pelajar (Card) */
+    .card-container {
+        background-color: rgba(255, 255, 255, 0.7); /* Sedikit transparan agar animasi terlihat */
+        padding: 30px;
+        border-radius: 12px;
+        box-shadow: 0 8px 30px rgba(0, 0, 0, 0.2); /* Bayangan lebih tebal untuk efek keren */
+        width: 90%;
+        max-width: 500px;
+        text-align: center;
+        /* Tambahkan sedikit animasi masuk saat halaman dimuat (opsional) */
+        transform: scale(0.95);
+        opacity: 0;
+        animation: FadeIn 1s ease-out 0.5s forwards;
+    }
+
+    @keyframes FadeIn {
+        to {
+            opacity: 1;
+            transform: scale(1);
+        }
+    }
+
+
+    /* Gaya-gaya lainnya (tetap sama) */
+    .header {
+        background-color: #08124b;
+        color: white;
+        padding: 15px;
+        border-radius: 8px 8px 0 0;
+        margin: -30px -30px 20px -30px;
+        font-size: 1.5em;
+        font-weight: bold;
+    }
+
+    .photo-frame {
+        border: 4px solid #0e0d58; /* Ganti warna bingkai agar sesuai header */
+        border-radius: 50%; /* Membuat bingkai foto menjadi lingkaran (opsional) */
+        width: 120px;
+        height: 120px;
+        overflow: hidden;
+        margin: 0 auto 20px;
+        box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    }
+
+    .photo-frame img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+    }
+
+    .biodata-item {
+        text-align: left;
+        margin-bottom: 10px;
+        padding-bottom: 5px;
+        border-bottom: 1px dashed #ddd;
+    }
+
+    .biodata-item:last-child {
+        border-bottom: none;
+        margin-bottom: 0;
+    }
+
+    .label {
+        font-weight: bold;
+        color: #555;
+        display: inline-block;
+        width: 120px;
+    }
+
+    .value {
+        color: #333;
+    }
+    </style>
+</head>
+<body>
+
+    <div class="card-container">
+        
+        <div class="header">
+            TANDA PENGENAL PELAJAR
+        </div>
+
+        <div class="photo-frame">
+            <img src="iyas.jpg" alt="Foto Siswa/Pelajar">
+        </div>
+        
+        <div class="biodata-item">
+            <span class="label">Nama Lengkap</span>
+            <span class="value">: [ALVIN ILLYASAPUTRA]</span>
+        </div>
+        <div class="biodata-item">
+            <span class="label">NIS / NISN</span>
+            <span class="value">: [13403]</span>
+        </div>
+        <div class="biodata-item">
+            <span class="label">Tempat/Tgl Lahir</span>
+            <span class="value">: [SUKOHARJO], [01-07-2010]</span>
+        </div>
+        <div class="biodata-item">
+            <span class="label">Sekolah</span>
+            <span class="value">: [SMK MUTUHARJO]</span>
+        </div>
+        <div class="biodata-item">
+            <span class="label">Kelas / Jurusan</span>
+            <span class="value">: [X PPLG]</span>
+        </div>
+        <div class="biodata-item">
+            <span class="label">Alamat</span>
+            <span class="value">: [Pondok,Kepuh,tengkek rt1/rw8]</span>
+        </div>
+        <div class="biodata-item">
+            <span class="label">Kontak Siswa</span>
+            <span class="value">: [085892947913]</span>
+        </div>
+
+    </div>
+
+</body>
+</html>
